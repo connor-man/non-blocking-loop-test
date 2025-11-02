@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width,initial-scale=1" />
+      <title>non blocking loop test</title>
+      <!-- this is the stuff for pyscript -->
+      <link rel="stylesheet" href="https://pyscript.net/releases/2025.10.3/core.css">
+      <script type="module" src="https://pyscript.net/releases/2025.10.3/core.js"></script>
+  </head>
+  <body>
+    <div>time since launch:</div>
+    <!-- the output thingy -->
+    <div id="output1" class="font-mono"></div>
+    <!-- slime per second -->
+     <div id = "meter">slime per second: </div>
+    <!-- the javasscript part i sorta know how it works -->
+    <script>window.sleep = s => new Promise($ => setTimeout($, s * 250));</script>
+    <script type="mpy" src="./main.py" async></script>
+  </body>
+</html>
